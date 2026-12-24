@@ -9,7 +9,7 @@ next_url: privacy.html
 
 ## 1. Who we are and what this is
 
-Room8 is an app for people who share a home: a shared calendar and chores, a shared shopping list and inventory, group messaging, and a ledger for splitting household costs. It is operated by FELIX MANUEL PANTOJA and EDELSON GARCIA, two individual developers in MASSACHUSETTS, United States ("we", "us"). Room8 is not a company; there is no business entity behind it, and correspondence should go to the contact details in Section 12.
+Room8 is an app for people who share a home: a shared calendar and chores, a shared shopping list and inventory, group messaging, and a ledger for splitting household costs. Felix Manuel Pantoja and Edelson Garcia (“we”, “us”) independently operate Room8 as individuals in Massachusetts, United States. Room8 is unincorporated. Please use the contact details in Section 12 for correspondence.
 
 By creating an account you agree to these Terms. If you do not agree, do not create an account.
 
@@ -27,7 +27,7 @@ Apple's TestFlight terms apply alongside these. Beta access can end at any time,
 
 ## 4. Your account
 
-Accounts are created and authenticated through Supabase. You are responsible for keeping access to your email and device secure, and for everything done through your account. Tell us promptly at [support@room8.xyz](mailto:support@room8.xyz) if you believe someone else has used it.
+Accounts are created and authenticated through Supabase. You are responsible for keeping access to your email and device secure, and for everything done through your account. Tell us promptly at [support@roomeightapp.com](mailto:support@roomeightapp.com) if you believe someone else has used it.
 
 One person, one account. Do not impersonate anyone or register on someone else's behalf without their permission.
 
@@ -87,4 +87,4 @@ To the fullest extent the law allows, we are not liable for indirect or conseque
 
 We may update these Terms; material changes will be notified in the app before they take effect, and continuing to use Room8 afterwards means accepting them. These Terms are governed by the law of MASSACHUSETTS, United States.
 
-Room8 has no business premises, so contact is by email: [support@room8.xyz](mailto:support@room8.xyz).
+Room8 has no business premises, so contact is by email: [support@roomeightapp.com](mailto:support@roomeightapp.com).
