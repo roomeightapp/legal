@@ -64,17 +64,17 @@ When you delete your account, the following identifying information in your Room
 
 Your sign-in record is removed separately, by an automated weekly cleanup, so it can persist for up to seven days after the rest is gone. It grants access to nothing in the meantime. Routine backups age out on their own cycle.
 
-Optional analytics records are handled separately from account and household records. Turning analytics off stops future optional analytics collection on that device; it does not erase previously collected events. Deleting your Room8 account does not currently trigger automatic deletion of historical Mixpanel records. To request deletion of analytics associated with your account, contact [support@room8.xyz](mailto:support@room8.xyz) with the subject "Privacy request". Analytics retention depends on the project retention settings and applicable deletion requests; disabling analytics is not a retention or deletion setting.
+Optional analytics records are handled separately from account and household records. Turning analytics off stops future optional analytics collection on that device; it does not erase previously collected events. Deleting your Room8 account does not currently trigger automatic deletion of historical Mixpanel records. To request deletion of analytics associated with your account, contact [support@roomeightapp.com](mailto:support@roomeightapp.com) with the subject "Privacy request". Analytics retention depends on the project retention settings and applicable deletion requests; disabling analytics is not a retention or deletion setting.
 
 ## 4. Your rights
 
 Depending on where you live, you may have the right to access a copy of your data, correct it, delete it, object to or restrict processing, take it elsewhere in a portable form, and to be free from discrimination for exercising any of these. Residents of California, and of the EU and UK, have these rights by statute; we extend them to everyone.
 
-Delete your account yourself from Settings → Danger Zone → Delete account. For anything else, write to [support@room8.xyz](mailto:support@room8.xyz), marking the subject "Privacy request" so it is routed correctly. We respond within 45 DAYS — CCPA'S LIMIT.
+Delete your account yourself from Settings → Danger Zone → Delete account. For anything else, write to [support@roomeightapp.com](mailto:support@roomeightapp.com), marking the subject "Privacy request" so it is routed correctly. We respond within 45 DAYS — CCPA'S LIMIT.
 
 ## 5. Children
 
-Room8 is not for children under 13 and we do not knowingly collect their information. If we learn we have, we delete it. If you believe a child has registered, write to [support@room8.xyz](mailto:support@room8.xyz).
+Room8 is not for children under 13 and we do not knowingly collect their information. If we learn we have, we delete it. If you believe a child has registered, write to [support@roomeightapp.com](mailto:support@roomeightapp.com).
 
 ## 6. Security
 
@@ -82,4 +82,4 @@ Data is encrypted in transit. Files are stored in a private bucket reachable onl
 
 ## 7. Changes and contact
 
-We will notify you in the app before a material change takes effect. Room8 is run by two individuals, not a company, and has no business premises; the controller of your data is FELIX PANTOJA and EDELSON GARCIA, reachable at [support@room8.xyz](mailto:support@room8.xyz).
+We will notify you in the app before a material change takes effect. The two individuals who operate Room8 are the controllers of your data. Room8 is unincorporated and has no business premises. Contact us at [support@roomeightapp.com](mailto:support@roomeightapp.com).

@@ -42,7 +42,7 @@ Turning analytics off stops future optional analytics collection on that device.
 
 Deleting your Room8 account does not currently automatically delete historical Mixpanel records. Analytics retention depends on the project retention settings and applicable deletion requests. An opt-out is not a deletion request.
 
-To ask about or request deletion of analytics associated with your account, email [support@room8.xyz](mailto:support@room8.xyz) with the subject "Privacy request". We may need to verify account ownership to locate the appropriate records. Do not send your password or verification codes.
+To ask about or request deletion of analytics associated with your account, email [support@roomeightapp.com](mailto:support@roomeightapp.com) with the subject "Privacy request". We may need to verify account ownership to locate the appropriate records. Do not send your password or verification codes.
 
 ## 6. Essential service operations
 
