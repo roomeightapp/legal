@@ -87,4 +87,4 @@ Data is encrypted in transit. Files are stored in a private bucket reachable onl
 
 ## 7. Changes and contact
 
-We will notify you in the app before a material change takes effect. Felix Manuel Pantoja and Edelson Garcia independently operate Room8 and are the controllers of your data. Room8 is unincorporated and has no business premises. Contact us at [support@roomeightapp.com](mailto:support@roomeightapp.com).
+We will notify you in the app before a material change takes effect. The two individuals who operate Room8 are the controllers of your data. Room8 is unincorporated and has no business premises. Contact us at [support@roomeightapp.com](mailto:support@roomeightapp.com).

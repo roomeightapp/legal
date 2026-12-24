@@ -9,7 +9,7 @@ next_url: privacy.html
 
 ## 1. Who we are and what this is
 
-Room8 is an app for people who share a home: a shared calendar and chores, a shared shopping list and inventory, group messaging, and a ledger for splitting household costs. Felix Manuel Pantoja and Edelson Garcia (“we”, “us”) independently operate Room8 as individuals in Massachusetts, United States. Room8 is unincorporated. Please use the contact details in Section 12 for correspondence.
+Room8 is an app for people who share a home: a shared calendar and chores, a shared shopping list and inventory, group messaging, and a ledger for splitting household costs. Two individuals based in Massachusetts, United States (“we”, “us”), operate Room8. Room8 is unincorporated. Please use the contact details in Section 12 for correspondence.
 
 By creating an account you agree to these Terms. If you do not agree, do not create an account.
 
