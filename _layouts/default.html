@@ -7,7 +7,9 @@
 {% assign page_desc = page.description | default: site.description %}
 <title>{% if page.title %}{{ page.title }} · Room8{% else %}{{ site.title }}{% endif %}</title>
 <meta name="description" content="{{ page_desc }}">
-<link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+{% assign local_url = site.url | append: site.baseurl | append: page.url %}
+{% assign canonical = page.canonical_url | default: local_url %}
+<link rel="canonical" href="{{ canonical | escape }}">
 
 <!-- These links get pasted into App Store listings, TestFlight invites and
      group chats, so they need to unfurl as something other than a bare URL. -->
@@ -15,7 +17,7 @@
 <meta property="og:site_name" content="Room8 · TestFlight beta">
 <meta property="og:title" content="{{ page_title }}">
 <meta property="og:description" content="{{ page_desc }}">
-<meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+<meta property="og:url" content="{{ canonical | escape }}">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{{ page_title }}">
 <meta name="twitter:description" content="{{ page_desc }}">
@@ -57,7 +59,7 @@
       <span aria-hidden="true">›</span>
       {% if page.title %}<a href="{{ site.baseurl }}/">Legal</a><span aria-hidden="true">›</span><span>{{ page.title }}</span>{% else %}<span>Legal</span>{% endif %}
     </div>
-    <p class="footnote">Room8 is currently in beta and distributed through TestFlight. These documents govern the beta, a pre-release build where features change and data can be reset. Usage analytics are on by default and can be turned off in Settings.</p>
+    <p class="footnote">Room8 is currently in beta and distributed through TestFlight. These documents govern the beta, a pre-release build where features change and data can be reset. Usage analytics are optional, off until you opt in, and can be turned off in Settings.</p>
     <div class="fcols">
       <div class="fcol"><h4>Documents</h4><div class="flinks"><a href="{{ site.baseurl }}/terms.html">Terms of Service</a><a href="{{ site.baseurl }}/privacy.html">Privacy Policy</a><a href="{{ site.baseurl }}/usage-analytics.html">Usage Analytics</a></div></div>
       <div class="fcol"><h4>Contact Us</h4><div class="flinks"><a href="mailto:support@roomeightapp.com">support@roomeightapp.com</a></div></div>
