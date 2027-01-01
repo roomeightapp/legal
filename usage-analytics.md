@@ -1,8 +1,9 @@
 ---
 layout: doc
+canonical_url: https://roomeightapp.com/usage-analytics/
 title: Usage Analytics
-updated: Last updated 19 September 2026.
-description: How Room8 uses Mixpanel, what is collected, and how to turn optional analytics off.
+updated: Last updated 4 November 2026.
+description: How Room8 uses Mixpanel, what is collected, and how to choose optional analytics.
 next_title: Privacy Policy
 next_url: privacy.html
 ---
@@ -11,9 +12,9 @@ next_url: privacy.html
 
 Room8 uses Mixpanel to understand which features people use, where they encounter difficulties, and how we can improve usability and reliability.
 
-Usage analytics is **on by default**, including before you sign in or create an account. You can turn it off using **Share usage analytics** during signup or in Settings. Your choice is separate from accepting the Terms of Service. Turning it off does not prevent you from using Room8's core features.
+Usage analytics is **off until you explicitly opt in**. The optional **I agree to share Usage Analytics** checkbox during signup starts unchecked. You can also enable or disable analytics in Settings. Your choice is separate from accepting the Terms of Service and does not affect access to Room8's core features.
 
-The preference applies to this device. It is preserved across app restarts, sign-in and sign-out. A reinstall or a different device may start with analytics enabled again. Events that occur while analytics is disabled are discarded; they are not replayed if you turn it back on.
+The preference applies to this device. It is preserved across app restarts, sign-in and sign-out. A reinstall or a different device starts with analytics off until you opt in there. Previously saved opt-outs remain off. An enabled preference saved by an older default-on version does not count as opt-in: analytics stays off until you make a new explicit choice. Events that occur while analytics is disabled are discarded; they are not replayed if you turn it on.
 
 ## 2. What analytics includes
 
@@ -46,4 +47,4 @@ To ask about or request deletion of analytics associated with your account, emai
 
 ## 6. Essential service operations
 
-The usage analytics switch controls optional Mixpanel tracking. It does not disable the account, authentication, security, or operational processing needed to run Room8, as described in our [Privacy Policy](privacy.html).
+The usage analytics control applies to optional Mixpanel tracking. It does not disable the account, authentication, security, or operational processing needed to run Room8, as described in our [Privacy Policy](privacy.html).

@@ -1,7 +1,8 @@
 ---
 layout: doc
+canonical_url: https://roomeightapp.com/privacy/
 title: Privacy Policy
-updated: Last updated 21 October 2026.
+updated: Last updated 4 November 2026.
 description: What the Room8 TestFlight beta collects, who processes it, and how long it is kept.
 next_title: Terms of Service
 next_url: terms.html
@@ -24,17 +25,17 @@ Every category below corresponds to data the app actually stores.
 | Shopping & inventory | Items, quantities, categories, costs, who added and who bought | Run the shared list |
 | Usage analytics (optional) | Screens viewed, feature interactions, event times, app/device information, analytics identifiers and an internal account ID when signed in | Understand feature adoption and improve usability and reliability |
 | Device | Push token, device id, platform, last seen | Send notifications you have enabled |
-| In-app surveys (optional) | Answers you submit, your internal account ID, submission time and survey dismissal records | Let Room8 administrators review feedback to improve the app and avoid repeated prompts |
+| Past in-app surveys | Answers you submitted, your internal account ID, submission time and survey dismissal records | Let Room8 administrators review past feedback |
 
-### Optional in-app surveys
+### Past in-app surveys
 
-Survey participation is optional. Responses are linked to your Room8 account and are not anonymous. Only authorized Room8 administrators can review them; they are not shared with your household or sent as usage analytics events. Survey responses are stored separately from optional usage analytics. Responses and survey dismissal records are removed when you delete your Room8 account. You can also request their deletion using the contact details below. Disabling usage analytics does not delete survey responses.
+Room8 no longer offers in-app surveys. If you chose to participate, your responses are linked to your Room8 account and are not anonymous. Only authorized Room8 administrators can review them; they are not shared with your household or sent as usage analytics events. Survey responses are stored separately from optional usage analytics. Responses and survey dismissal records are removed when you delete your Room8 account. You can also request their deletion using the contact details below. Disabling usage analytics does not delete survey responses.
 
 ### Optional usage analytics
 
-We use Mixpanel to understand how people use Room8 and improve the app. Usage analytics is on by default, including before you sign in or create an account. You can turn it off using **Share usage analytics** during signup or in Settings. Your choice is separate from accepting the Terms of Service and does not affect access to core features.
+We use Mixpanel to understand how people use Room8 and improve the app. Usage analytics is off until you explicitly opt in. The optional **I agree to share Usage Analytics** checkbox during signup starts unchecked. You can also enable or disable analytics in Settings. Your choice is separate from accepting the Terms of Service and does not affect access to core features.
 
-The preference is saved on your device and remains in effect across sign-in and sign-out. A different device or a reinstall may start with analytics enabled again. Events that occur while analytics is disabled are discarded and are not replayed if you enable it later.
+The preference is saved on your device and remains in effect across app restarts, sign-in and sign-out. A different device or a reinstall starts with analytics off until you opt in there. Previously saved opt-outs remain off. An enabled preference saved by an older default-on version requires a new explicit opt-in before collection resumes. Events that occur while analytics is disabled are discarded and are not replayed if you enable it later.
 
 Analytics may include screen names, feature interactions, event times, app version, operating system, device information, and analytics identifiers. When signed in, events may be associated with your internal Room8 account ID. This is not anonymous data. Like other online services, Mixpanel receives connection information such as an IP address when the app sends requests.
 
@@ -75,7 +76,7 @@ Optional analytics records are handled separately from account and household rec
 
 Depending on where you live, you may have the right to access a copy of your data, correct it, delete it, object to or restrict processing, take it elsewhere in a portable form, and to be free from discrimination for exercising any of these. Residents of California, and of the EU and UK, have these rights by statute; we extend them to everyone.
 
-Delete your account yourself from Settings → Danger Zone → Delete account. For anything else, write to [support@roomeightapp.com](mailto:support@roomeightapp.com), marking the subject "Privacy request" so it is routed correctly. We respond within 45 DAYS — CCPA'S LIMIT.
+Delete your account yourself from Settings → Delete account. For anything else, write to [support@roomeightapp.com](mailto:support@roomeightapp.com), marking the subject "Privacy request" so it is routed correctly. We respond within 45 DAYS — CCPA'S LIMIT.
 
 ## 5. Children
 

@@ -1,7 +1,8 @@
 ---
 layout: doc
+canonical_url: https://roomeightapp.com/terms/
 title: Terms of Service
-updated: Last updated 19 September 2026. Effective on acceptance.
+updated: Last updated 4 November 2026. Effective on acceptance.
 description: The terms you agree to when you use the Room8 TestFlight beta.
 next_title: Privacy Policy
 next_url: privacy.html
@@ -57,7 +58,7 @@ If you subscribe to a calendar feed, you confirm you are entitled to share it. W
 
 ### Optional usage analytics
 
-Room8 uses Mixpanel for optional usage analytics to understand feature adoption and improve usability and reliability. Analytics is on by default, including before sign-in. You can turn it off using **Share usage analytics** during signup or in Settings without losing access to core features. Your analytics choice is separate from acceptance of these Terms and is saved on your device.
+Room8 uses Mixpanel for optional usage analytics to understand feature adoption and improve usability and reliability. Analytics is off until you explicitly opt in using the optional, initially unchecked **I agree to share Usage Analytics** checkbox during signup or the analytics control in Settings. You can disable it in Settings without losing access to core features. Your analytics choice is separate from acceptance of these Terms and is saved on your device.
 
 Our [Privacy Policy](privacy.html) and [Usage Analytics](usage-analytics.html) page describe the information involved, device-specific preferences, retention and deletion requests.
 
@@ -73,7 +74,7 @@ You agree not to:
 
 ## 10. Ending your account
 
-You may stop using Room8 and delete your account at any time from Settings → Danger Zone → Delete account. Deletion is immediate and cannot be undone. We may suspend or close an account that breaks these Terms or that we are legally required to close, and we will tell you why unless the law prevents us.
+You may stop using Room8 and delete your account at any time from Settings → Delete account. Deletion is immediate and cannot be undone. We may suspend or close an account that breaks these Terms or that we are legally required to close, and we will tell you why unless the law prevents us.
 
 Content you shared into a household — messages you sent, balances involving other people — may remain visible to that household after you leave, because it is also part of their record.
 
